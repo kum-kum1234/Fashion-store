@@ -4,7 +4,7 @@ import Navbar from "../../components/Navbar/Navbar";
 import Footer from "../../components/Footer/Footer";
 import SearchBar from "../../components/SearchBar/SearchBar";
 import CategoryFilter from "../../components/CategoryFilter/CategoryFilter";
-import SortDropdown from "../../components/SortDropdown/SortDropdown";
+import SortDropDown from "../../components/SortDropDown/SortDropDown";
 import ProductCard from "../../components/ProductCard/ProductCard";
 import SkeletonCard from "../../components/SkeletonCard/SkeletonCard";
 

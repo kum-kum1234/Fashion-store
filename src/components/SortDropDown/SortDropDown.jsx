@@ -1,4 +1,4 @@
-import "./SortDropdown.css";
+import "./SortDropDown.css";
 
 function SortDropdown({ sortOption, setSortOption }) {
   return (
