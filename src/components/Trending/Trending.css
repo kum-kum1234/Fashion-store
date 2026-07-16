@@ -1,0 +1,101 @@
+.trending{
+
+    padding:100px 0;
+
+    background:#f8fafc;
+
+}
+
+.trending h2{
+
+    text-align:center;
+
+    font-size:42px;
+
+}
+
+.trending p{
+
+    text-align:center;
+
+    color:#666;
+
+    margin:15px 0 50px;
+
+}
+
+.trending-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:30px;
+
+}
+
+.trending-card{
+
+    position:relative;
+
+}
+
+.badge{
+
+    position:absolute;
+
+    top:18px;
+
+    left:18px;
+
+    z-index:100;
+
+    color:white;
+
+    padding:7px 15px;
+
+    border-radius:30px;
+
+    font-size:13px;
+
+    font-weight:600;
+
+}
+
+.new{
+
+    background:#2563eb;
+
+}
+
+.sale{
+
+    background:#ef4444;
+
+}
+
+.hot{
+
+    background:#f59e0b;
+
+}
+
+@media(max-width:1000px){
+
+.trending-grid{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+
+@media(max-width:650px){
+
+.trending-grid{
+
+grid-template-columns:1fr;
+
+}
+
+}

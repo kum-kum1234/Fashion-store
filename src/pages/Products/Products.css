@@ -1,0 +1,28 @@
+.products-page{
+    min-height:100vh;
+    padding-bottom:80px;
+}
+
+.products-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:30px;
+    margin-top:40px;
+}
+
+.no-product{
+    text-align:center;
+    width:100%;
+    padding:80px;
+    color:#666;
+}
+
+@media(max-width:768px){
+
+.products-grid{
+
+grid-template-columns:1fr;
+
+}
+
+}

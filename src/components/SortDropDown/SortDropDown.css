@@ -1,0 +1,32 @@
+.sort-dropdown{
+    display:flex;
+    flex-direction:column;
+    gap:8px;
+    margin:25px 0;
+}
+
+.sort-dropdown label{
+    font-size:15px;
+    font-weight:600;
+}
+
+.sort-dropdown select{
+    width:250px;
+    padding:12px;
+    border:1px solid #ddd;
+    border-radius:8px;
+    background:white;
+    font-size:15px;
+    outline:none;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.sort-dropdown select:hover{
+    border-color:#2563eb;
+}
+
+.sort-dropdown select:focus{
+    border-color:#2563eb;
+    box-shadow:0 0 5px rgba(37,99,235,.3);
+}
